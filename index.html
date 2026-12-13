@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2z-detailing — Детейлинг в Академгородке</title>
+  <meta name="description" content="Детейлинг 2z-detailing в Академгородке, ул. Демакова, 30/4, бокс 8. Плёнка, полировка, керамика, химчистка, шумоизоляция.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="2z-detailing на главную">2z-detailing</a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#prices">Прайс</a>
+        <a href="#gallery">Работы</a>
+        <a href="#calculator">Расчёт</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79139549550" class="header-phone">+7 (913) 954-95-50</a>
+        <a href="#calculator" class="btn btn-primary btn-sm">Записаться</a>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#prices">Прайс</a>
+      <a href="#gallery">Работы</a>
+      <a href="#calculator">Расчёт</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+79139549550" class="mobile-phone">+7 (913) 954-95-50</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <h1 class="hero-anim" style="--delay: 0ms">Студия детейлинга в Академгородке</h1>
+          <div class="hero-aside hero-anim" style="--delay: 90ms">
+            <p class="hero-lead">
+              Оклейка плёнкой, полировка, керамика, химчистка и шумоизоляция. Ул. Демакова, 30/4, бокс 8.
+            </p>
+            <div class="hero-cta">
+              <a href="#calculator" class="btn btn-primary btn-lg">Подобрать услуги</a>
+              <a href="https://wa.me/79139549550" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-banner hero-anim-media" style="--delay: 160ms">
+          <img src="assets/porsche-bay.jpg" alt="Porsche Cayenne у бокса 2z-detailing на ул. Демакова, 30/4" width="1600" height="1067">
+        </div>
+
+        <div class="hero-strip hero-anim" style="--delay: 240ms" aria-label="Рейтинг и основные цены">
+          <a href="#reviews" class="strip-item">
+            <span class="strip-label">2ГИС</span>
+            <strong class="strip-value">4.9 <span class="star" aria-hidden="true">★</span> · 34 отзыва</strong>
+          </a>
+          <a href="#prices" class="strip-item">
+            <span class="strip-label">Зоны риска в плёнку</span>
+            <strong class="strip-value">от 50 000 ₽</strong>
+          </a>
+          <a href="#prices" class="strip-item">
+            <span class="strip-label">Полировка кузова</span>
+            <strong class="strip-value">от 14 000 ₽</strong>
+          </a>
+          <a href="#prices" class="strip-item">
+            <span class="strip-label">Химчистка салона</span>
+            <strong class="strip-value">от 12 000 ₽</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="section section-tinted" id="prices">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div class="section-head">
+            <h2>Прайс</h2>
+            <p class="section-desc">Цены из 2ГИС от 25 ноября 2026. Точную стоимость назовём после осмотра.</p>
+          </div>
+
+          <div class="price-tabs" role="tablist" aria-label="Категории услуг">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-filter="all">Все (18)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="film">Плёнка</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="polish">Полировка</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="interior">Салон</button>
+          </div>
+        </div>
+
+        <div class="price-sheet reveal" id="priceLedger" role="list">
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка зон риска</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">от 50 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка в цветную плёнку / смена цвета</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">от 174 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка лобовых стёкол</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">20 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка крыши в чёрный цвет</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">16 000–20 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка передней оптики</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">6 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка зеркал</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">6 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка ветровых стёкол мотоциклов</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">от 5 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Оклейка плёнкой</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">от 1 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="film">
+            <div class="ledger-title">
+              <h3>Антихром элемента</h3>
+              <span class="ledger-cat">Плёнка</span>
+            </div>
+            <div class="ledger-price">от 500 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="polish">
+            <div class="ledger-title">
+              <h3>Покрытие керамикой</h3>
+              <span class="ledger-cat">Полировка</span>
+            </div>
+            <div class="ledger-price">от 15 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="polish">
+            <div class="ledger-title">
+              <h3>Полировка кузова</h3>
+              <span class="ledger-cat">Полировка</span>
+            </div>
+            <div class="ledger-price">от 14 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="polish">
+            <div class="ledger-title">
+              <h3>Защитное покрытие кузова</h3>
+              <span class="ledger-cat">Защита кузова</span>
+            </div>
+            <div class="ledger-price">от 4 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="polish">
+            <div class="ledger-title">
+              <h3>Полировка фар</h3>
+              <span class="ledger-cat">Полировка</span>
+            </div>
+            <div class="ledger-price">от 750 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="polish">
+            <div class="ledger-title">
+              <h3>Полировка авто</h3>
+              <span class="ledger-cat">Полировка</span>
+            </div>
+            <div class="ledger-price">от 500 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="interior">
+            <div class="ledger-title">
+              <h3>Предпродажная подготовка</h3>
+              <span class="ledger-cat">Салон и кузов</span>
+            </div>
+            <div class="ledger-price">от 15 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="interior">
+            <div class="ledger-title">
+              <h3>Химчистка салона</h3>
+              <span class="ledger-cat">Химчистка</span>
+            </div>
+            <div class="ledger-price">от 12 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="interior">
+            <div class="ledger-title">
+              <h3>Шумоизоляция салона</h3>
+              <span class="ledger-cat">Шумоизоляция</span>
+            </div>
+            <div class="ledger-price">от 5 000 ₽</div>
+          </div>
+
+          <div class="ledger-row" role="listitem" data-cat="interior">
+            <div class="ledger-title">
+              <h3>Химчистка авто</h3>
+              <span class="ledger-cat">Химчистка</span>
+            </div>
+            <div class="ledger-price">от 2 000 ₽</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY (NO CAPTIONS) -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <h2>Работы</h2>
+          <a href="https://vk.ru/2zdetailing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            Все фото во ВКонтакте
+          </a>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-wide reveal" style="--delay: 0ms">
+            <img src="assets/mercedes-v.jpg" alt="Mercedes-Benz V-Class после детейлинга в 2z-detailing" loading="lazy">
+          </div>
+
+          <div class="gallery-item reveal" style="--delay: 80ms">
+            <img src="assets/bmw-engine.jpg" alt="Чистый моторный отсек BMW M Performance" loading="lazy">
+          </div>
+
+          <div class="gallery-item reveal" style="--delay: 0ms">
+            <img src="assets/lexus-wheel.jpg" alt="Колесо и арка Lexus после детейлинга" loading="lazy">
+          </div>
+
+          <div class="gallery-item gallery-wide reveal" style="--delay: 80ms">
+            <img src="assets/kia-optima.jpg" alt="Чёрная Kia Optima после полировки кузова" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section section-tinted" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Расчёт и запись</h2>
+          <p class="section-desc">Отметьте услуги, и список сразу соберётся в сообщение для WhatsApp.</p>
+        </div>
+
+        <div class="calc-layout reveal">
+          <div class="service-checks" id="serviceChecks">
+            <label class="check-tile">
+              <input type="checkbox" value="Оклейка зон риска (от 50 000 ₽)" data-price="50000" checked>
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Оклейка зон риска</strong>
+                <small>от 50 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Полировка кузова (от 14 000 ₽)" data-price="14000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Полировка кузова</strong>
+                <small>от 14 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Покрытие керамикой (от 15 000 ₽)" data-price="15000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Покрытие керамикой</strong>
+                <small>от 15 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Химчистка салона (от 12 000 ₽)" data-price="12000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Химчистка салона</strong>
+                <small>от 12 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Оклейка лобового стекла (20 000 ₽)" data-price="20000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Оклейка лобового стекла</strong>
+                <small>20 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Оклейка передней оптики (6 000 ₽)" data-price="6000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Оклейка передней оптики</strong>
+                <small>6 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Шумоизоляция салона (от 5 000 ₽)" data-price="5000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Шумоизоляция салона</strong>
+                <small>от 5 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Предпродажная подготовка (от 15 000 ₽)" data-price="15000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Предпродажная подготовка</strong>
+                <small>от 15 000 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Полировка фар (от 750 ₽)" data-price="750">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Полировка фар</strong>
+                <small>от 750 ₽</small>
+              </span>
+            </label>
+
+            <label class="check-tile">
+              <input type="checkbox" value="Оклейка крыши в чёрный цвет (16 000–20 000 ₽)" data-price="16000">
+              <span class="check-box" aria-hidden="true"></span>
+              <span class="check-text">
+                <strong>Крыша в чёрный цвет</strong>
+                <small>16 000–20 000 ₽</small>
+              </span>
+            </label>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <div class="summary-top">
+              <span class="summary-label">Ориентир по прайсу</span>
+              <div class="summary-price" id="calcPrice">от 50 000 ₽</div>
+              <p class="summary-note">Точная цена после осмотра.</p>
+            </div>
+
+            <div class="summary-list" id="calcSelectedList"></div>
+
+            <div class="booking-form">
+              <div class="field">
+                <label for="carModel">Автомобиль</label>
+                <input type="text" id="carModel" name="carModel" placeholder="Марка и модель">
+              </div>
+
+              <div class="form-actions">
+                <a href="#" id="whatsappCalcBtn" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                  Отправить в WhatsApp
+                </a>
+                <a href="https://t.me/+79139549550" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
+                  Telegram
+                </a>
+                <a href="tel:+79139549550" class="btn btn-secondary btn-full">
+                  +7 (913) 954-95-50
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERBATIM REVIEWS FROM 2GIS -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <h2>Отзывы</h2>
+          <a href="https://2gis.ru/novosibirsk/firm/70000001038942719/tab/reviews" target="_blank" rel="noopener noreferrer" class="rating-pill">
+            <span class="rating-score">4.9 ★</span>
+            <span>34 отзыва в 2ГИС</span>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-entry reveal" style="--delay: 0ms">
+            <p>«Привез из Японии машину, а она оказалась ну очень грязная внутри. Ни одна из привезенных ранее рядом не стоит)) Даже не пытался своими силами устранить загрязнения, начинал потихоньку расстраиваться, но потом решился и приехал к ребятам из 2z. На работу ушло всего 3 часа, и после было сложно поверить, что я сижу в салоне того же автомобиля, который загнал к мастерам. Это реально Мастера с большой буквы! Спасибо за качество и грамотный подход, с вами приятно и комфортно работать!»</p>
+            <footer>
+              <strong>Антон Nippon Auto</strong>
+              <span>9 декабря 2026 · 2ГИС</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-entry reveal" style="--delay: 80ms">
+            <p>«Тут работают мастера своего дела! Уже не в первый раз у них делаю различные работы, все на высшем уровне! Еще и цены демократичные при том что качество работ остается на высшем уровне. Делал тут полировку фар с оклейкой в пленку, так же в последний раз клеил кусок крыши 30 см, чтобы камни не били краску над лобовым… Вообщем всем доволен, части описанных выше работ уже больше года, дефектов со временем не обнаружено. Однозначно советую!»</p>
+            <footer>
+              <strong>Павел Вернер</strong>
+              <span>17 августа 2026 · 2ГИС</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-entry reveal" style="--delay: 0ms">
+            <p>«Ребята работают безупречно. Уже третий год, уже бывалый Фокус 2012 года обновляется до состояния почти «как с завода». Очень аккуратно работают и с подкапотным пространством, и с интерьером.»</p>
+            <footer>
+              <strong>Макс Кузаков</strong>
+              <span>6 августа 2025 · 2ГИС</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-entry reveal" style="--delay: 80ms">
+            <p>«Делал полную полировку кузова с покрытием керамики, все супер, результатом очень доволен!»</p>
+            <footer>
+              <strong>Антон Курилов</strong>
+              <span>3 августа 2026 · 2ГИС</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section section-tinted" id="contacts">
+      <div class="container contacts-grid reveal">
+        <div class="contacts-info">
+          <h2>Контакты</h2>
+          <p class="section-desc">Академгородок, 6 минут пешком от остановки «Кутателадзе».</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Адрес</dt>
+              <dd>Новосибирск, ул. Демакова, 30/4, бокс 8</dd>
+            </div>
+            <div>
+              <dt>Телефоны</dt>
+              <dd class="phones-list">
+                <a href="tel:+79139549550" class="contact-link">+7 (913) 954-95-50</a>
+                <a href="tel:+79139016825" class="contact-link">+7 (913) 901-68-25</a>
+              </dd>
+            </div>
+            <div>
+              <dt>График</dt>
+              <dd class="hours-list">
+                <span>Пн – Пт: 10:00 – 19:00</span>
+                <span>Сб: 12:00 – 18:00</span>
+                <span>Вс: выходной</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Оплата</dt>
+              <dd>Наличные · Карта · Перевод</dd>
+            </div>
+          </dl>
+
+          <div class="contact-buttons">
+            <a href="https://wa.me/79139549550" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">WhatsApp</a>
+            <a href="https://t.me/+79139549550" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Telegram</a>
+            <a href="https://vk.ru/2zdetailing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">ВКонтакте</a>
+            <a href="https://2gis.ru/novosibirsk/firm/70000001038942719" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">2ГИС</a>
+          </div>
+        </div>
+
+        <div class="map-panel" aria-label="Карта проезда">
+          <iframe
+            title="2z-detailing на карте, ул. Демакова, 30/4"
+            src="https://yandex.ru/map-widget/v1/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%94%D0%B5%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0%2C%2030%2F4&z=16"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>2z-detailing</strong>
+        <span>ул. Демакова, 30/4, бокс 8</span>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+79139549550">+7 (913) 954-95-50</a>
+        <a href="https://vk.ru/2zdetailing" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+        <a href="https://2gis.ru/novosibirsk/firm/70000001038942719" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
